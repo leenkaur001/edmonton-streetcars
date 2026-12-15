@@ -1,0 +1,27 @@
+DESN 340  ·  Class 2 starting point
+Edmonton Street Cars home page
+https://leenkaur001.github.io/edmonton-streetcars/
+
+WHAT IS IN HERE
+
+  index.html      The complete home page markup. Nothing is missing.
+  normalize.css   Somebody else wrote this. Link it, never edit it.
+  images/         All the photographs, the logo and the icons.
+
+
+
+
+
+FIRST THINGS TO DO
+
+  1. Unzip this folder somewhere you will find it again.
+     Not in Downloads. Not on the Desktop with forty other things.
+
+  2. Open index.html in your browser. 
+
+  3. Open index.html in Sublime Text and scroll through it.
+     
+
+
+
+ 
